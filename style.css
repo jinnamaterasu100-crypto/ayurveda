@@ -1,0 +1,234 @@
+/* General CSS Introduction */
+/* Universal selector to reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Box Model Property */
+}
+
+:root {
+    /* Theming & Custom Variables */
+    --color-saffron: #FF9933; /* For CTA buttons & accents */
+    --color-green: #3D9970;   /* For headings & natural elements */
+    --color-blue: #0077B6;    /* For logo & links */
+    --color-background: #F4F4F4; /* Light background */
+    --color-text: #333;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Roboto', sans-serif;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.6;
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+
+main {
+    background-color: rgb(221, 176, 221);
+}
+
+.header {
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+    display: flex; /* Flexbox Layout */
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: var(--color-green);
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex; /* Flexbox for navigation links */
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--color-text);
+    font-weight: 500;
+    transition: color 0.3s ease; /* Transition effect */
+}
+
+.nav-links a:hover {
+    color: var(--color-saffron);
+}
+
+/* Hero Section Styling */
+.hero-section {
+    background-color: lightblue; /* Light green background */
+    text-align: center;
+    padding: 6rem 1rem;
+    background-image: url('https://via.placeholder.com/1200x600?text=Ayurveda+Banner');
+    background-size: cover;
+    background-position: center;
+    color: rgb(31, 30, 30); /* Text color on image */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-section h1 {
+    font-family: var(--font-heading);
+    font-size: 3rem; /* Font Sizing */
+    margin-bottom: 1rem;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* CTA Button Styling & Animation */
+.cta-button {
+    background-color: var(--color-saffron);
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: transform 0.3s ease, background-color 0.3s ease; /* Transition for button animation */
+}
+
+.cta-button:hover {
+    background-color: #e68a2e; /* Darker saffron on hover */
+    transform: scale(1.05); /* Animation on hover */
+}
+
+/* Section Styling */
+.products-section, .about-section, .contact-section {
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section-title {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    color: black;
+    margin-bottom: 2rem;
+}
+
+/* Product Grid (CSS Grid Layout) */
+.product-grid {
+    display: grid; /* Grid Layout */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+#oil {
+    width: 100%;
+    height: auto;
+    background-size: cover;
+}
+
+.product-card:hover {
+    transform: translateY(-10px); /* Animation on hover */
+}
+
+.product-card img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.buy-button {
+    background-color: var(--color-blue);
+    color: white;
+    border: none;
+    padding: 0.6rem 1.5rem;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.buy-button:hover {
+    background-color: #005A92; /* Darker blue */
+}
+
+/* Contact Form */
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#contactForm input,
+#contactForm textarea {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #333;
+    color: white;
+}
+
+.memb {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+}
+
+table {
+    width: 50%;
+    height: auto;
+    justify-content: space-evenly;
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 500;
+    font-size: 1rem;
+    color: silver;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        margin-top: 1rem;
+    }
+
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+}
+
+/* about section styling */
+.about-section p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.15rem;
+    color: black;
+}
