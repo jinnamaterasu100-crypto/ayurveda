@@ -1,0 +1,2 @@
+# ayurveda
+ayurveda for medicap
